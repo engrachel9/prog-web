@@ -1,0 +1,95 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #555;
+}
+
+/* Container central */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+
+    /* CENTRALIZA TODO O TEXTO */
+    text-align: center;
+}
+
+/* Bloco do conteúdo textual */
+.conteudo-texto {
+    max-width: 520px; /* largura limitada pelo título */
+    margin: 0 auto;   /* centraliza o bloco */
+    text-align: center;
+}
+
+/* Título */
+.conteudo-texto h1 {
+    font-size: 36px;
+    color: #000;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+/* Parágrafos abaixo do título */
+.conteudo-texto .texto {
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+
+/* Imagem do topo */
+.imagem-topo img {
+    width: 250px;
+    margin-bottom: 20px;
+}
+
+/* Título principal */
+h1 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+/* Destaque azul do título */
+.destaque {
+    color: #1e90ff;
+}
+
+/* Parágrafos */
+.texto {
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Destaque dentro do texto */
+.destaque-texto {
+    color: #1e90ff;
+    font-weight: bold;
+}
+
+/* Links inferiores */
+.links {
+    margin-top: 30px;
+}
+
+.links a {
+    margin: 0 15px;
+    font-size: 14px;
+    text-decoration: none;
+    color: #1e90ff;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
